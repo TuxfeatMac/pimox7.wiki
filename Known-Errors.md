@@ -1,6 +1,3 @@
-# Known Errors
-
-
 ### ln: failed to create symbolic link
  *  ln: failed to create symbolic link /boot/pve/vmlinuz: Operation not permitted
  *  ln: failed to create symbolic link /boot/pve/initrd.img: Operation not permitted
